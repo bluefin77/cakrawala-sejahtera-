@@ -84,8 +84,9 @@ const Navbar = () => {
             ))}
             <Button
               onClick={() => scrollToSection("contact")}
-              variant={isScrolled ? "default" : "secondary"}
+              variant="secondary"
               size="sm"
+              className="text-secondary-foreground"
             >
               Contact Us
             </Button>
@@ -118,8 +119,8 @@ const Navbar = () => {
               <div className="px-4">
                 <Button
                   onClick={() => scrollToSection("contact")}
-                  variant="default"
-                  className="w-full"
+                  variant="secondary"
+                  className="w-full text-secondary-foreground"
                   size="sm"
                 >
                   Contact Us
