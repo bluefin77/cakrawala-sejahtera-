@@ -50,7 +50,7 @@ const Hero = () => {
           <Button 
             size="lg" 
             variant="outline"
-            className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+            className="border-2 border-primary-foreground bg-transparent text-primary-foreground hover:bg-primary-foreground hover:text-primary"
             onClick={() => scrollToSection("contact")}
           >
             Contact Us
