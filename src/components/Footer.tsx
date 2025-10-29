@@ -3,7 +3,7 @@ import { Mail, MapPin } from "lucide-react";
 
 const Footer = () => {
   return (
-    <footer className="bg-primary text-primary-foreground py-12">
+    <footer id="contact" className="bg-primary text-primary-foreground py-12">
       <div className="container px-4 mx-auto">
         <div className="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {/* Logo and Company Name */}

@@ -3,8 +3,22 @@ import heroShip from "@/assets/hero-ship.jpg";
 import { ArrowRight } from "lucide-react";
 
 const Hero = () => {
+  const scrollToSection = (sectionId: string) => {
+    const element = document.getElementById(sectionId);
+    if (element) {
+      const offset = 80;
+      const elementPosition = element.getBoundingClientRect().top;
+      const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+      window.scrollTo({
+        top: offsetPosition,
+        behavior: "smooth",
+      });
+    }
+  };
+
   return (
-    <section className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+    <section id="hero" className="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0 z-0">
         <img 
@@ -28,6 +42,7 @@ const Hero = () => {
             size="lg" 
             variant="secondary"
             className="group"
+            onClick={() => scrollToSection("services")}
           >
             Our Services
             <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
@@ -36,6 +51,7 @@ const Hero = () => {
             size="lg" 
             variant="outline"
             className="border-2 border-primary-foreground text-primary-foreground hover:bg-primary-foreground hover:text-primary"
+            onClick={() => scrollToSection("contact")}
           >
             Contact Us
           </Button>
